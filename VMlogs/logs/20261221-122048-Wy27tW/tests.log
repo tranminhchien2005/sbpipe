@@ -1,0 +1,66 @@
+Log directory: logs/20261221-122048-Wy27tW
+Linux chien-computer 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+kernel=7.0.0-48-generic arch=x86_64 CPUs=4
+PASS T01: major=239 minors=0,1 default capacity=4096
+RUN T10 (capacity=4096)
+PASS T10 capacity=4096
+RUN T02 (capacity=4096)
+PASS T02 capacity=4096
+RUN T03 (capacity=4096)
+PASS T03 capacity=4096
+RUN T04 (capacity=4096)
+PASS T04 capacity=4096
+RUN T05 (capacity=4096)
+PASS T05 capacity=4096
+RUN T06 (capacity=4096)
+PASS T06 capacity=4096
+RUN T07 (capacity=4096)
+PASS T07 capacity=4096
+RUN T08 (capacity=4096)
+PASS T08 capacity=4096
+RUN T09 (capacity=4096)
+PASS T09 capacity=4096
+RUN T11 (capacity=4096)
+PASS T11 capacity=4096
+RUN T12 (capacity=4096)
+PASS T12 capacity=4096
+RUN T13 (capacity=4096)
+PASS T13 capacity=4096
+RUN T14 capacity=257 (forces 64-byte records across the ring boundary)
+RUN T14: 4 writers, 4 readers, 60 s, 64 bytes/record
+writer[0] sent=559830 unique=559830
+writer[1] sent=565933 unique=565933
+writer[2] sent=575281 unique=575281
+writer[3] sent=557512 unique=557512
+reader[0] received=559457
+reader[1] received=564127
+reader[2] received=557130
+reader[3] received=577842
+PASS T14 elapsed=60.001 s sent=2258556 received=2258556 bytes=144547584 missing=0 duplicate=0 corrupt=0
+rmmod: ERROR: Module sbpipe is in use
+PASS T15: busy while open, removed after close, no leftover nodes/class/major
+insmod: ERROR: could not insert module ./sbpipe.ko: Invalid parameters
+RUN T10 (capacity=64)
+PASS T10 capacity=64
+RUN T03 (capacity=64)
+PASS T03 capacity=64
+RUN T08 (capacity=64)
+PASS T08 capacity=64
+RUN T11 (capacity=64)
+PASS T11 capacity=64
+RUN T10 (capacity=97)
+PASS T10 capacity=97
+RUN T03 (capacity=97)
+PASS T03 capacity=97
+RUN T08 (capacity=97)
+PASS T08 capacity=97
+RUN T11 (capacity=97)
+PASS T11 capacity=97
+PASS T16: capacity=63 rejected, 64 and 97 verified
+RUN T17: negative control, the following T05 must fail with ETIMEDOUT
+FAIL T05: got -1, expected 4, errno=110 (Connection timed out)
+Negative exit=42
+PASS T17: same T05 passed on sbpipe and exposed the lock error on sbpipe_bad
+PASS T18: no kernel diagnostics during the run
+ALL PASS
+Saved logs: logs/20261221-122048-Wy27tW

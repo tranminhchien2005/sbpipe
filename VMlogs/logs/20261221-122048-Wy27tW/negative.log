@@ -1,0 +1,1 @@
+FAIL T05: got -1, expected 4, errno=110 (Connection timed out)

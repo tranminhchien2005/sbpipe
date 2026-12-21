@@ -1,0 +1,12 @@
+[ 1151.589567] sbpipe-tests-7768-23755-BEGIN
+[ 1151.603341] sbpipe: major=239 minors=0,1 capacity=4096
+[ 1152.264427] sbpipe: unregistered
+[ 1152.296651] sbpipe: major=239 minors=0,1 capacity=257
+[ 1212.325715] sbpipe: unregistered
+[ 1212.395994] sbpipe: major=239 minors=0,1 capacity=64
+[ 1212.585461] sbpipe: unregistered
+[ 1212.611660] sbpipe: major=239 minors=0,1 capacity=97
+[ 1212.800463] sbpipe: unregistered
+[ 1212.828642] sbpipe: major=239 minors=0,1 capacity=4096
+[ 1214.889379] sbpipe: unregistered
+[ 1214.910173] sbpipe-tests-7768-23755-END
